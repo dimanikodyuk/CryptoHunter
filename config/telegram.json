@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "enabled": true,
+  "token": "",
+  "chat_id": "",
+  "notification_level": "info",
+  "send_critical": true,
+  "send_daily_report": true,
+  "send_weekly_report": false,
+  "commands_enabled": true
+}

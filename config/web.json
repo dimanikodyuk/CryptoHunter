@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "host": "127.0.0.1",
+  "port": 5000,
+  "debug": false,
+  "secret_key": "",
+  "refresh_interval_seconds": 2,
+  "chart_interval_seconds": 60,
+  "theme": "dark",
+  "max_log_lines": 1000,
+  "enable_websocket": true
+}

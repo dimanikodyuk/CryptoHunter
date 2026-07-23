@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "level": "INFO",
+  "max_file_size_mb": 10,
+  "backup_count": 5,
+  "log_sql": false,
+  "log_api": true,
+  "log_grid": true,
+  "log_telegram": true,
+  "log_websocket": true,
+  "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+  "date_format": "%Y-%m-%d %H:%M:%S"
+}

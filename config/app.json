@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "mode": "paper",
+  "exchange": "bybit",
+  "symbol": "ETHUSDT",
+  "initial_balance": 200.0,
+  "timezone": "UTC",
+  "auto_backup": true,
+  "backup_interval_hours": 24,
+  "health_check_interval_seconds": 60,
+  "max_restart_attempts": 3,
+  "shutdown_timeout_seconds": 30
+}

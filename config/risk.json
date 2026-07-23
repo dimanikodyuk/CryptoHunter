@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "limits": {
+    "max_daily_loss_percent": 5.0,
+    "max_drawdown_percent": 15.0,
+    "max_open_orders": 20,
+    "max_position_size_percent": 80.0,
+    "min_balance_usdt": 10.0,
+    "max_fee_percent": 0.5
+  },
+  "protection": {
+    "emergency_stop": true,
+    "duplicate_order_protection": true,
+    "min_order_interval_seconds": 1,
+    "slippage_protection_percent": 0.5
+  }
+}
